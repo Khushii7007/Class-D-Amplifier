@@ -31,7 +31,6 @@ Simulation waveforms and circuit analysis will be documented here.
 
 - `Circuit/` – Circuit schematic and design files.
 - `Simulation_Results/` – Simulation waveforms and output plots.
-- `Documentation/` – Project documentation.
 
 ## Author
 
